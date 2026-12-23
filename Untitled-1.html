@@ -1,0 +1,1722 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#191919">
+<title>السويسرية للمطابخ | أناقة في مطبخك</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  /* VIDEO GALLERY */
+
+.gallery-item video {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  background:#191919;
+  cursor:pointer;
+}
+
+.gallery-video {
+  position:relative;
+}
+
+.gallery-video .gallery-caption {
+  pointer-events:none;
+}
+:root {
+  --dark:#171817;
+  --dark2:#242521;
+  --gold:#c8a767;
+  --gold2:#96753c;
+  --white:#fff;
+  --cream:#f6f4ef;
+  --gray:#888;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'Cairo',sans-serif;
+  color:var(--dark);
+  background:white;
+  overflow-x:hidden;
+  line-height:1.6;
+}
+
+body.no-scroll { overflow:hidden; }
+
+a { text-decoration:none; color:inherit; }
+
+button,input,textarea { font-family:inherit; }
+
+img {
+  display:block;
+  width:100%;
+}
+
+.container {
+  width:min(1200px,92%);
+  margin:auto;
+}
+
+.gold { color:var(--gold); }
+
+::selection {
+  background:var(--gold);
+  color:var(--dark);
+}
+
+:focus-visible {
+  outline:3px solid var(--gold);
+  outline-offset:4px;
+}
+
+/* HEADER */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(23,24,23,.92);
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(200,167,103,.2);
+}
+
+.navbar {
+  min-height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  color:white;
+  font-weight:900;
+  font-size:19px;
+}
+
+.logo-icon {
+  width:40px;
+  height:40px;
+  border:1px solid var(--gold);
+  border-radius:12px;
+  background:rgba(200,167,103,.08);
+  color:var(--gold);
+  display:grid;
+  place-items:center;
+  font-size:22px;
+}
+
+.logo small {
+  display:block;
+  font-size:9px;
+  color:#aaa;
+  letter-spacing:2px;
+  font-weight:500;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:25px;
+  color:#ddd;
+  font-size:13px;
+}
+
+.nav-links a {
+  position:relative;
+  transition:.3s;
+}
+
+.nav-links a:hover { color:var(--gold); }
+
+.nav-links a::after {
+  content:"";
+  position:absolute;
+  right:0;
+  bottom:-8px;
+  width:0;
+  height:2px;
+  background:var(--gold);
+  transition:width .3s ease;
+}
+
+.nav-links a:hover::after { width:100%; }
+
+.gold-btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  background:var(--gold);
+  color:#171717;
+  padding:11px 23px;
+  border:0;
+  border-radius:8px;
+  min-height:46px;
+  cursor:pointer;
+  font-weight:800;
+  font-size:13px;
+  transition:.3s;
+  box-shadow:0 6px 20px rgba(200,167,103,.16);
+}
+
+.gold-btn:hover {
+  background:#dfc17e;
+  transform:translateY(-2px);
+}
+
+.menu-btn {
+  display:none;
+  background:none;
+  border:1px solid var(--gold);
+  border-radius:8px;
+  color:var(--gold);
+  width:42px;
+  height:42px;
+  font-size:23px;
+  cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height:clamp(570px,75vh,800px);
+  position:relative;
+  display:flex;
+  align-items:center;
+  isolation:isolate;
+  background:
+    linear-gradient(180deg,rgba(13,14,12,.15),rgba(13,14,12,.55)),
+    linear-gradient(90deg,rgba(20,20,17,.16) 0%,rgba(20,20,17,.55) 45%,rgba(15,16,14,.93) 100%),
+    url("https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%201.39.01%20AM.jpeg")
+    center/cover no-repeat;
+  background-color:#191713;
+  color:white;
+}
+
+.hero::before {
+  content:"";
+  position:absolute;
+  inset:22px;
+  border:1px solid rgba(200,167,103,.28);
+  pointer-events:none;
+  z-index:-1;
+}
+
+.hero-content {
+  max-width:650px;
+  padding:90px 0;
+}
+
+.hero-label {
+  display:inline-block;
+  padding:7px 14px;
+  border:1px solid rgba(200,167,103,.35);
+  border-radius:999px;
+  background:rgba(23,24,23,.35);
+  color:var(--gold);
+  font-size:14px;
+  font-weight:800;
+  margin-bottom:18px;
+}
+
+.hero h1 {
+  font-size:clamp(36px,5vw,65px);
+  line-height:1.45;
+  font-weight:900;
+  margin-bottom:20px;
+  letter-spacing:-.02em;
+}
+
+.hero h1 span { color:var(--gold); }
+
+.hero p {
+  color:#e4e2dc;
+  line-height:2;
+  font-size:15px;
+  max-width:520px;
+  margin-bottom:28px;
+}
+
+.hero-actions {
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.outline-btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:10px 22px;
+  border:1px solid #ddd;
+  border-radius:8px;
+  min-height:46px;
+  color:white;
+  font-size:13px;
+  transition:.3s;
+}
+
+.outline-btn:hover {
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+/* GENERAL */
+
+section { padding:85px 0; }
+
+.section-title {
+  text-align:center;
+  margin-bottom:42px;
+}
+
+.section-title span {
+  display:inline-block;
+  color:var(--gold2);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.02em;
+}
+
+.section-title h2 {
+  font-size:30px;
+  font-weight:900;
+  margin:7px 0;
+  letter-spacing:-.02em;
+}
+
+.section-title p {
+  color:var(--gray);
+  font-size:13px;
+  line-height:1.9;
+}
+
+/* KITCHEN TYPES */
+
+.types { background:var(--cream); }
+
+.types-grid {
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  gap:18px;
+}
+
+.type-card {
+  grid-column:span 2;
+  background:white;
+  cursor:pointer;
+  overflow:hidden;
+  transition:.3s;
+  border:1px solid rgba(30,30,25,.06);
+  border-radius:14px;
+  box-shadow:0 8px 28px rgba(30,30,25,.04);
+}
+
+.type-card:nth-child(4) { grid-column:2 / span 2; }
+.type-card:nth-child(5) { grid-column:4 / span 2; }
+
+.type-card:hover {
+  transform:translateY(-6px);
+  box-shadow:0 18px 40px rgba(30,30,25,.12);
+}
+
+.type-card img {
+  height:210px;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.type-card:hover img { transform:scale(1.05); }
+
+.type-info { padding:20px; }
+
+.type-info h3 {
+  font-size:17px;
+  margin-bottom:5px;
+}
+
+.type-info p {
+  color:var(--gray);
+  font-size:12px;
+}
+
+.type-info .more {
+  display:inline-block;
+  color:var(--gold2);
+  font-weight:800;
+  font-size:12px;
+  margin-top:12px;
+  transition:transform .3s ease;
+}
+
+.type-card:hover .more { transform:translateX(-4px); }
+
+/* QUALITY */
+
+.quality {
+  background:linear-gradient(135deg,#171817,#262720);
+  color:white;
+}
+
+.quality-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+
+.quality-image img {
+  height:400px;
+  object-fit:cover;
+  border-radius:16px;
+  box-shadow:0 18px 50px rgba(0,0,0,.25);
+}
+
+.quality-content span {
+  color:var(--gold);
+  font-weight:800;
+  font-size:13px;
+}
+
+.quality-content h2 {
+  font-size:34px;
+  line-height:1.5;
+  margin:12px 0 18px;
+}
+
+.quality-content p {
+  color:#aaa;
+  font-size:13px;
+  line-height:2.2;
+  margin-bottom:25px;
+}
+
+.quality-points {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.quality-point {
+  padding:13px;
+  border:1px solid rgba(200,167,103,.22);
+  border-radius:10px;
+  background:rgba(255,255,255,.03);
+  font-size:12px;
+}
+
+.quality-point strong {
+  color:var(--gold);
+  display:block;
+  margin-bottom:4px;
+}
+
+/* GALLERY */
+
+.gallery { background:#fff; }
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  grid-auto-rows:210px;
+  gap:13px;
+}
+
+.gallery-item {
+  position:relative;
+  overflow:hidden;
+  cursor:pointer;
+  background:#ddd;
+  border-radius:12px;
+}
+
+.gallery-item:first-child { grid-row:span 2; }
+
+.gallery-item img {
+  height:100%;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.gallery-item:hover img { transform:scale(1.08); }
+
+.gallery-caption {
+  position:absolute;
+  bottom:0;
+  right:0;
+  width:100%;
+  padding:50px 15px 13px;
+  color:white;
+  font-size:14px;
+  font-weight:800;
+  background:linear-gradient(transparent,rgba(0,0,0,.8));
+}
+
+/* STEPS */
+
+.steps { background:var(--cream); }
+
+.steps-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.step {
+  text-align:center;
+  padding:25px 15px;
+  background:white;
+  border:1px solid rgba(30,30,25,.06);
+  border-bottom:3px solid var(--gold);
+  border-radius:12px;
+  box-shadow:0 8px 28px rgba(30,30,25,.04);
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+
+.step:hover {
+  transform:translateY(-5px);
+  box-shadow:0 16px 36px rgba(30,30,25,.1);
+}
+
+.step-number {
+  width:48px;
+  height:48px;
+  border:1px solid var(--gold);
+  border-radius:12px;
+  background:#faf7ef;
+  color:var(--gold2);
+  display:grid;
+  place-items:center;
+  margin:0 auto 15px;
+  font-weight:900;
+}
+
+.step h3 {
+  font-size:15px;
+  margin-bottom:8px;
+}
+
+.step p {
+  color:var(--gray);
+  font-size:12px;
+  line-height:1.9;
+}
+
+/* CTA */
+
+.cta {
+  background:linear-gradient(120deg,#b28e4d,#d4b879,#b99657);
+  text-align:center;
+  padding:55px 15px;
+}
+
+.cta h2 {
+  font-size:27px;
+  font-weight:900;
+  margin-bottom:10px;
+}
+
+.cta p {
+  font-size:13px;
+  margin-bottom:22px;
+}
+
+.dark-btn {
+  display:inline-block;
+  padding:12px 28px;
+  background:var(--dark);
+  color:white;
+  border-radius:8px;
+  min-height:46px;
+  font-size:13px;
+  font-weight:800;
+  transition:.3s;
+}
+
+.dark-btn:hover { background:#333; }
+
+/* CONTACT */
+
+.contact { background:#fff; }
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+}
+
+.contact-info h3 {
+  font-size:24px;
+  margin-bottom:13px;
+}
+
+.contact-info>p {
+  color:var(--gray);
+  font-size:13px;
+  line-height:2;
+  margin-bottom:20px;
+}
+
+.contact-detail {
+  padding:15px;
+  background:var(--cream);
+  margin-bottom:12px;
+  border-right:3px solid var(--gold);
+  border-radius:8px;
+  font-size:13px;
+}
+
+.contact-detail strong {
+  display:block;
+  margin-bottom:4px;
+}
+
+.contact-form {
+  background:var(--cream);
+  padding:28px;
+  border:1px solid #eae6dc;
+  border-radius:16px;
+  box-shadow:0 14px 40px rgba(30,30,25,.06);
+}
+
+.contact-form h3 {
+  margin-bottom:20px;
+  font-size:19px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width:100%;
+  padding:13px;
+  margin-bottom:13px;
+  border:1px solid #e5e2da;
+  border-radius:8px;
+  background:white;
+  outline:none;
+  font-size:13px;
+  transition:border-color .3s,box-shadow .3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(200,167,103,.15);
+}
+
+.contact-form textarea {
+  height:110px;
+  resize:vertical;
+}
+
+.contact-form button { width:100%; }
+
+/* FOOTER */
+
+footer {
+  background:var(--dark);
+  color:white;
+  padding:35px 0;
+}
+
+.footer-content {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.footer-content p {
+  color:#aaa;
+  font-size:12px;
+}
+
+.footer-links {
+  display:flex;
+  gap:18px;
+  font-size:12px;
+  color:#ccc;
+}
+
+.footer-links a:hover { color:var(--gold); }
+
+/* WHATSAPP */
+
+.whatsapp {
+  position:fixed;
+  bottom:22px;
+  left:20px;
+  width:53px;
+  height:53px;
+  border-radius:50%;
+  background:#20c96b;
+  color:white;
+  z-index:900;
+  display:grid;
+  place-items:center;
+  font-size:25px;
+  box-shadow:0 5px 20px #0003;
+  transition:transform .3s,box-shadow .3s;
+}
+
+.whatsapp:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px #0004;
+}
+
+/* LIGHTBOX */
+
+.lightbox {
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.96);
+  z-index:3000;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:65px 65px 55px;
+}
+
+.lightbox.active { display:flex; }
+
+.lightbox img {
+  max-width:100%;
+  max-height:82vh;
+  width:auto;
+  object-fit:contain;
+  border-radius:5px;
+}
+
+.lightbox button {
+  position:absolute;
+  border:0;
+  background:#ffffff20;
+  color:white;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  border-radius:8px;
+  transition:.2s;
+}
+
+.lightbox button:hover {
+  background:var(--gold);
+  color:black;
+}
+
+.lightbox-close {
+  top:20px;
+  left:22px;
+  width:45px;
+  height:45px;
+  font-size:28px;
+}
+
+.lightbox-prev,
+.lightbox-next {
+  top:50%;
+  transform:translateY(-50%);
+  width:45px;
+  height:50px;
+  font-size:30px;
+}
+
+.lightbox-prev { right:10px; }
+.lightbox-next { left:10px; }
+
+.lightbox-count {
+  position:absolute;
+  bottom:17px;
+  color:white;
+  font-size:13px;
+}
+
+/* TYPE MODAL */
+
+.modal {
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:2500;
+  background:#000b;
+  padding:20px;
+  align-items:center;
+  justify-content:center;
+}
+
+.modal.active { display:flex; }
+
+.modal-box {
+  background:white;
+  width:min(650px,100%);
+  max-height:90vh;
+  overflow:auto;
+  position:relative;
+  border-radius:16px;
+}
+
+.modal-box img {
+  height:270px;
+  object-fit:cover;
+}
+
+.modal-body { padding:25px; }
+
+.modal-body h3 { margin-bottom:10px; }
+
+.modal-body p {
+  color:#777;
+  line-height:2;
+  font-size:13px;
+}
+
+.modal-close {
+  position:absolute;
+  top:12px;
+  left:12px;
+  width:38px;
+  height:38px;
+  border:0;
+  border-radius:8px;
+  background:white;
+  font-size:25px;
+  cursor:pointer;
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity:0;
+  transform:translateY(25px);
+  transition:opacity .7s ease,transform .7s ease;
+}
+
+.reveal.show {
+  opacity:1;
+  transform:translateY(0);
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after {
+    transition-duration:.01ms !important;
+  }
+  .reveal {
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .nav-links {
+    gap:13px;
+    font-size:11px;
+  }
+
+  .nav-cta { display:none; }
+
+  .types-grid { grid-template-columns:repeat(2,1fr); }
+
+  .type-card,
+  .type-card:nth-child(4),
+  .type-card:nth-child(5) {
+    grid-column:auto;
+  }
+
+  .quality-grid { gap:25px; }
+
+  .steps-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:650px) {
+  .container { width:92%; }
+
+  .navbar {
+    min-height:68px;
+    flex-wrap:wrap;
+  }
+
+  .menu-btn { display:block; }
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:68px;
+    right:0;
+    width:100%;
+    background:#191919;
+    flex-direction:column;
+    align-items:stretch;
+    padding:15px 5%;
+    gap:0;
+    border-top:1px solid #333;
+  }
+
+  .nav-links.open { display:flex; }
+
+  .nav-links a {
+    padding:12px 0;
+    border-bottom:1px solid #333;
+    font-size:14px;
+  }
+
+  .nav-links a::after { display:none; }
+
+  .hero { min-height:520px; }
+
+  .hero::before { inset:12px; }
+
+  .hero-content { padding:65px 0; }
+
+  .hero h1 { font-size:37px; }
+
+  .hero p { font-size:13px; }
+
+  section { padding:60px 0; }
+
+  .section-title h2 { font-size:24px; }
+
+  .types-grid {
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+
+  .type-card img { height:145px; }
+
+  .type-info { padding:12px; }
+
+  .type-info h3 { font-size:13px; }
+
+  .type-info p { font-size:10px; }
+
+  .quality-grid,
+  .contact-grid {
+    grid-template-columns:1fr;
+    gap:28px;
+  }
+
+  .quality-image img { height:270px; }
+
+  .quality-content h2 { font-size:27px; }
+
+  .quality-points { gap:8px; }
+
+  .gallery-grid {
+    grid-template-columns:1fr 1fr;
+    grid-auto-rows:155px;
+    gap:9px;
+  }
+
+  .gallery-item:first-child { grid-row:span 2; }
+
+  .gallery-caption {
+    font-size:11px;
+    padding:25px 9px 9px;
+  }
+
+  .steps-grid { gap:10px; }
+
+  .step { padding:18px 8px; }
+
+  .step h3 { font-size:13px; }
+
+  .step p { font-size:10px; }
+
+  .cta h2 { font-size:22px; }
+
+  .contact-form { padding:20px; }
+
+  .footer-content {
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .lightbox { padding:60px 40px; }
+
+  .lightbox img { max-height:70vh; }
+}
+
+@media(max-width:370px) {
+  .types-grid { grid-template-columns:1fr; }
+  .type-card img { height:200px; }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="logo">
+      <div class="logo-icon">S</div>
+      <div>
+        السويسرية للمطابخ
+        <small>AL SWISS KITCHENS</small>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">الرئيسية</a>
+      <a href="#types">أنواع المطابخ</a>
+      <a href="#quality">الجودة والخامات</a>
+      <a href="#gallery">معرض الصور</a>
+      <a href="#steps">مراحل التنفيذ</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <a href="#contact" class="gold-btn nav-cta">اطلب معاينة</a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="فتح القائمة"
+      aria-expanded="false">☰</button>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content reveal">
+
+      <div class="hero-label">مطابخ بمعايير سويسرية</div>
+
+      <h1>
+        دقة سويسرية...
+        <br>
+        <span>أناقة في مطبخك</span>
+      </h1>
+
+      <p>
+        مطابخ تجمع بين الجودة العالية والتصميم العصري،
+        لتنعم بتفاصيل عملية وأنيقة تناسب ذوقك واحتياجاتك.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#gallery" class="gold-btn">تصفح أعمالنا</a>
+        <a href="#contact" class="outline-btn">اطلب معاينة</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TYPES -->
+
+<section class="types" id="types">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <span>تصميمات متنوعة</span>
+      <h2>أنواع المطابخ</h2>
+      <p>اختار التصميم الأقرب لذوقك وشوف التفاصيل.</p>
+    </div>
+
+    <div class="types-grid">
+
+      <article class="type-card reveal"
+        data-title="مطبخ مودرن"
+        data-description="تصميم عصري بخطوط بسيطة وألوان متناسقة، مع استغلال عملي للمساحة وتفاصيل أنيقة.">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.37.23%20AM%20(1).jpeg" alt="مطبخ مودرن">
+        <div class="type-info">
+          <h3>مطبخ مودرن</h3>
+          <p>بساطة وأناقة في كل تفصيلة</p>
+          <span class="more">اكتشف التفاصيل ←</span>
+        </div>
+      </article>
+
+      <article class="type-card reveal"
+        data-title="مطبخ كلاسيك"
+        data-description="تصميم كلاسيكي يجمع بين الألوان الدافئة والتفاصيل الراقية لمحبي الطابع الفخم.">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.32.01%20AM%20(2).jpeg" alt="مطبخ كلاسيك">
+        <div class="type-info">
+          <h3>مطبخ كلاسيك</h3>
+          <p>فخامة بتفاصيل مميزة</p>
+          <span class="more">اكتشف التفاصيل ←</span>
+        </div>
+      </article>
+
+      <article class="type-card reveal"
+        data-title="مطبخ خشابي"
+        data-description="لمسات خشبية تمنح المطبخ إحساساً بالدفء مع تصميم متناسق وعملي.">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.48.24%20AM.jpeg" alt="مطبخ خشابي">
+        <div class="type-info">
+          <h3>مطبخ خشابي</h3>
+          <p>دفء الخشب وجمال التصميم</p>
+          <span class="more">اكتشف التفاصيل ←</span>
+        </div>
+      </article>
+
+      <article class="type-card reveal"
+        data-title="مطبخ أسود"
+        data-description="اختيار جريء يجمع بين اللون الأسود والتفاصيل العصرية لإطلالة مميزة.">
+        <img src="https://i.pinimg.com/1200x/27/81/18/2781185458a584dfc401e6fb3f5bb92d.jpg" alt="مطبخ أسود">
+        <div class="type-info">
+          <h3>مطبخ أسود</h3>
+          <p>شخصية قوية وأناقة عصرية</p>
+          <span class="more">اكتشف التفاصيل ←</span>
+        </div>
+      </article>
+
+      <article class="type-card reveal"
+        data-title="مطبخ فاتح"
+        data-description="ألوان فاتحة تمنح المكان إحساساً بالاتساع والهدوء والإضاءة الجميلة.">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.32.01%20AM.jpeg" alt="مطبخ فاتح">
+        <div class="type-info">
+          <h3>مطبخ فاتح</h3>
+          <p>هدوء وإضاءة واتساع</p>
+          <span class="more">اكتشف التفاصيل ←</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- QUALITY -->
+
+<section class="quality" id="quality">
+  <div class="container quality-grid">
+
+    <div class="quality-image reveal">
+      <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%201.06.16%20AM.jpeg" alt="تفاصيل مطبخ فاخر">
+    </div>
+
+    <div class="quality-content reveal">
+      <span>الجودة في التفاصيل</span>
+
+      <h2>
+        جمال يُرى...
+        <br>
+        <span class="gold">وجودة تدوم</span>
+      </h2>
+
+      <p>
+        نهتم باختيار التصميم المناسب والخامات والتشطيبات،
+        لأننا نؤمن أن جمال المطبخ الحقيقي يبدأ من التفاصيل
+        الصغيرة التي تصنع فرقاً كبيراً.
+      </p>
+
+      <div class="quality-points">
+        <div class="quality-point">
+          <strong>01</strong>
+          تصميم حسب الطلب
+        </div>
+
+        <div class="quality-point">
+          <strong>02</strong>
+          تنوع في الألوان
+        </div>
+
+        <div class="quality-point">
+          <strong>03</strong>
+          استغلال المساحات
+        </div>
+
+        <div class="quality-point">
+          <strong>04</strong>
+          اهتمام بالتشطيبات
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <span>من تنفيذنا</span>
+      <h2>شغلنا على الحقيقة</h2>
+      <p>شوف صور من أعمالنا واختار الفكرة اللي تناسبك.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.32.01%20AM%20(1).jpeg" alt="صورة من أعمال السويسرية للمطابخ 1" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Image 2026-12-23 at 9.04.23 AM - Shortcut.lnk" alt="صورة من أعمال السويسرية للمطابخ 2" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.32.01%20AM%20(3).jpeg" alt="صورة من أعمال السويسرية للمطابخ 3" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.32.01%20AM.jpeg" alt="صورة من أعمال السويسرية للمطابخ 4" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.32.32%20AM.jpeg" alt="صورة من أعمال السويسرية للمطابخ 5" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.35.10%20AM%20(1).jpeg" alt="صورة من أعمال السويسرية للمطابخ 6" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.35.10%20AM%20(2).jpeg" alt="صورة من أعمال السويسرية للمطابخ 7" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.37.23%20AM%20(1).jpeg" alt="صورة من أعمال السويسرية للمطابخ 8" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.37.23%20AM.jpeg" alt="صورة من أعمال السويسرية للمطابخ 9" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.37.24%20AM.jpeg" alt="صورة من أعمال السويسرية للمطابخ 10" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%203.12.31%20AM%20(1).jpeg" alt="صورة من أعمال السويسرية للمطابخ 11" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%202.48.24%20AM.jpeg" alt="صورة من أعمال السويسرية للمطابخ 12" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%203.12.31%20AM.jpeg" alt="صورة من أعمال السويسرية للمطابخ 13" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+
+      <div class="gallery-item reveal">
+        <img src="https://uploads.onecompiler.io/456cc8pzb/45cwfcbmt/WhatsApp%20Image%202026-12-23%20at%203.12.31%20AM%20(2).jpeg" alt="صورة من أعمال السويسرية للمطابخ 14" loading="lazy">
+        <div class="gallery-caption">من أعمالنا</div>
+      </div>
+<!-- VIDEO 1 -->
+
+<div class="gallery-item gallery-video reveal">
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Video 2026-12-23 at 8.18.58 AM - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+<!-- VIDEO 2 -->
+
+<div class="gallery-item gallery-video reveal">
+
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Video 2026-12-23 at 7.44.29 AM (4) - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+<!-- VIDEO 3 -->
+
+<div class="gallery-item gallery-video reveal">
+
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Video 2026-12-23 at 7.44.29 AM - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+<!-- VIDEO 4 -->
+
+<div class="gallery-item gallery-video reveal">
+
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="WhatsApp Video 2026-12-23 at 7.44.29 AM (5) - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+
+<!-- VIDEO 5-->
+
+<div class="gallery-item gallery-video reveal">
+
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Video 2026-12-23 at 8.18.57 AM - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+<!-- VIDEO 6-->
+
+<div class="gallery-item gallery-video reveal">
+
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Video 2026-12-23 at 8.18.58 AM (2) - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+<!-- VIDEO 7 -->
+
+<div class="gallery-item gallery-video reveal">
+  <video controls playsinline preload="metadata"
+         poster="صورة-غلاف-الفيديو.jpg">
+
+    <source src="C:\Users\Amira\Desktop\السوسريه\WhatsApp Video 2026-12-23 at 7.44.28 AM - Shortcut.lnk" type="video/mp4">
+
+    المتصفح لا يدعم تشغيل الفيديو.
+
+  </video>
+
+  <div class="gallery-caption">فيديو من أعمالنا</div>
+
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- STEPS -->
+
+<section class="steps" id="steps">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <span>رحلتك معنا</span>
+      <h2>من الفكرة إلى التنفيذ</h2>
+      <p>خطوات واضحة علشان توصل لمطبخ أحلامك.</p>
+    </div>
+
+    <div class="steps-grid">
+
+      <div class="step reveal">
+        <div class="step-number">01</div>
+        <h3>التواصل</h3>
+        <p>نتعرف على فكرتك واحتياجاتك.</p>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-number">02</div>
+        <h3>المعاينة</h3>
+        <p>تحديد المساحة والمقاسات.</p>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-number">03</div>
+        <h3>التصميم</h3>
+        <p>اختيار الألوان والخامات والتفاصيل.</p>
+      </div>
+
+      <div class="step reveal">
+        <div class="step-number">04</div>
+        <h3>التنفيذ</h3>
+        <p>تنفيذ وتركيب المطبخ.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+  <div class="container">
+    <h2>خلّي مطبخك يحكي عن ذوقك</h2>
+    <p>ابدأ معنا أول خطوة نحو مطبخ يجمع بين الأناقة والعملية.</p>
+    <a href="#contact" class="dark-btn">اطلب معاينة الآن</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="section-title reveal">
+      <span>نحن هنا لمساعدتك</span>
+      <h2>تواصل مع السويسرية للمطابخ</h2>
+      <p>احكيلنا عن المطبخ اللي بتحلم بيه.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="contact-info reveal">
+        <h3>يسعدنا تواصلك معنا</h3>
+
+        <p>
+          سواء كنت بتجهز بيت جديد أو بتجدد مطبخك،
+          فريقنا جاهز يساعدك تختار التصميم المناسب.
+        </p>
+
+        <div class="contact-detail">
+          <strong>رقم الهاتف</strong>
+
+<a href="tel:+966557305607" dir="ltr">+966 55 730 5607</a>        </div>
+
+        <div class="contact-detail">
+          <strong>العنوان</strong>
+          <span>الطائف مقابل مستشفى الأمير منصور طريق المطار</span>
+        </div>
+
+        <div class="contact-detail">
+          <span>
+            طوال أيام الأسبوع<br>
+            من 9:00 صباحًا إلى 12:00 ظهرًا<br>
+            ومن 4:00 عصرًا إلى 11:00 مساءً
+          </span>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <h3>اطلب معاينة أو استفسر</h3>
+
+        <input type="text" id="customerName"
+          placeholder="الاسم بالكامل" required>
+
+        <input type="tel" id="customerPhone"
+          placeholder="رقم الموبايل" required>
+
+        <textarea id="customerMessage"
+          placeholder="اكتب تفاصيل طلبك..." required></textarea>
+
+        <button class="gold-btn" type="submit">
+          إرسال الطلب عبر واتساب
+        </button>
+      </form>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container footer-content">
+
+    <div class="logo">
+      <div class="logo-icon">S</div>
+      <div>
+        السويسرية للمطابخ
+        <small>AL SWISS KITCHENS</small>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <a href="#home">الرئيسية</a>
+      <a href="#gallery">أعمالنا</a>
+      <a href="#contact">تواصل معنا</a>
+    </div>
+
+    <p>جميع الحقوق محفوظة © 2026 السويسرية للمطابخ</p>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP -->
+
+<a class="whatsapp" id="whatsappButton"
+   href="#" target="_blank" rel="noopener"
+   aria-label="واتساب">✆</a>
+
+<!-- IMAGE LIGHTBOX -->
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">×</button>
+  <button class="lightbox-prev" id="lightboxPrev" aria-label="الصورة السابقة">‹</button>
+  <img id="lightboxImage" src="" alt="صورة المطبخ">
+  <button class="lightbox-next" id="lightboxNext" aria-label="الصورة التالية">›</button>
+  <div class="lightbox-count" id="lightboxCount"></div>
+</div>
+
+<!-- TYPE DETAILS MODAL -->
+
+<div class="modal" id="typeModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose">×</button>
+    <img id="modalImage" src="" alt="نوع المطبخ">
+    <div class="modal-body">
+      <h3 id="modalTitle"></h3>
+      <p id="modalDescription"></p>
+      <br>
+      <a href="#contact" class="gold-btn" id="modalContact">اطلب تصميم مشابه</a>
+    </div>
+  </div>
+</div>
+
+<script>
+
+// ===================================
+// رقم واتساب الشركة
+// ===================================
+
+const whatsappNumber = " ‎+966055 730 5607";
+
+function openWhatsApp(message) {
+  const url = "https://wa.me/" + whatsappNumber +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+}
+
+// ===================================
+// MOBILE MENU
+// ===================================
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuBtn.textContent = isOpen ? "×" : "☰";
+  menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("open");
+    menuBtn.textContent = "☰";
+    menuBtn.setAttribute("aria-expanded", "false");
+  });
+});
+
+// ===================================
+// GALLERY LIGHTBOX
+// ===================================
+
+const galleryImages = [
+  ...document.querySelectorAll(".gallery-item img")
+];
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightboxImage");
+const lightboxCount = document.getElementById("lightboxCount");
+
+let currentImage = 0;
+
+function showImage(index) {
+  currentImage =
+    (index + galleryImages.length) % galleryImages.length;
+
+  lightboxImage.src = galleryImages[currentImage].src;
+  lightboxImage.alt = galleryImages[currentImage].alt;
+
+  lightboxCount.textContent =
+    `${currentImage + 1} / ${galleryImages.length}`;
+}
+
+function openLightbox(index) {
+  showImage(index);
+  lightbox.classList.add("active");
+  document.body.classList.add("no-scroll");
+}
+
+function closeLightbox() {
+  lightbox.classList.remove("active");
+  document.body.classList.remove("no-scroll");
+}
+
+galleryImages.forEach((img, index) => {
+  img.addEventListener("click", () => openLightbox(index));
+});
+
+document.getElementById("lightboxClose")
+  .addEventListener("click", closeLightbox);
+
+document.getElementById("lightboxNext")
+  .addEventListener("click", () => showImage(currentImage + 1));
+
+document.getElementById("lightboxPrev")
+  .addEventListener("click", () => showImage(currentImage - 1));
+
+lightbox.addEventListener("click", event => {
+  if (event.target === lightbox) closeLightbox();
+});
+
+// ===================================
+// KEYBOARD GALLERY CONTROLS
+// ===================================
+
+document.addEventListener("keydown", event => {
+  if (lightbox.classList.contains("active")) {
+    if (event.key === "Escape") closeLightbox();
+    if (event.key === "ArrowRight") showImage(currentImage + 1);
+    if (event.key === "ArrowLeft") showImage(currentImage - 1);
+  }
+
+  if (event.key === "Escape") closeTypeModal();
+});
+
+// ===================================
+// KITCHEN TYPE DETAILS
+// ===================================
+
+const typeModal = document.getElementById("typeModal");
+
+document.querySelectorAll(".type-card").forEach(card => {
+  card.addEventListener("click", () => {
+
+    document.getElementById("modalTitle").textContent =
+      card.dataset.title;
+
+    document.getElementById("modalDescription").textContent =
+      card.dataset.description;
+
+    document.getElementById("modalImage").src =
+      card.querySelector("img").src;
+
+    typeModal.classList.add("active");
+    document.body.classList.add("no-scroll");
+
+  });
+});
+
+function closeTypeModal() {
+  typeModal.classList.remove("active");
+  document.body.classList.remove("no-scroll");
+}
+
+document.getElementById("modalClose")
+  .addEventListener("click", closeTypeModal);
+
+typeModal.addEventListener("click", event => {
+  if (event.target === typeModal) closeTypeModal();
+});
+
+document.getElementById("modalContact")
+  .addEventListener("click", closeTypeModal);
+
+// ===================================
+// CONTACT FORM TO WHATSAPP
+// ===================================
+
+document.getElementById("contactForm")
+  .addEventListener("submit", event => {
+
+    event.preventDefault();
+
+    const name =
+      document.getElementById("customerName").value.trim();
+
+    const phone =
+      document.getElementById("customerPhone").value.trim();
+
+    const message =
+      document.getElementById("customerMessage").value.trim();
+
+    if (!name || !phone || !message) return;
+
+    const text =
+      "طلب جديد من موقع السويسرية للمطابخ\n\n" +
+      "الاسم: " + name + "\n" +
+      "رقم الهاتف: " + phone + "\n" +
+      "التفاصيل: " + message;
+
+    openWhatsApp(text);
+  });
+
+// ===================================
+// FLOATING WHATSAPP
+// ===================================
+
+document.getElementById("whatsappButton")
+  .addEventListener("click", event => {
+    event.preventDefault();
+    openWhatsApp("مرحباً، أريد الاستفسار عن مطابخ السويسرية.");
+  });
+
+// ===================================
+// SCROLL REVEAL
+// ===================================
+
+const revealObserver = new IntersectionObserver(entries => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      revealObserver.unobserve(entry.target);
+    }
+
+  });
+
+}, {
+  threshold:0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+  revealObserver.observe(element);
+});
+
+</script>
+
+</body>
+</html>
